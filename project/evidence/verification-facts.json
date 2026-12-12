@@ -1,0 +1,172 @@
+{
+  "scenarios": {
+    "water": [
+      "Штатный полив / ЦБ1",
+      "5 л, влажность 24 %",
+      "3 л, влажность 36 %, одна порция",
+      "Пульт показывает выдачу и остаток",
+      "water_tick1.png"
+    ],
+    "heat": [
+      "Перегрев / ЦБ3",
+      "29 °C, вентилятор выключен",
+      "29–26 °C включён, при 25 °C выключен",
+      "Пульт показывает режим вентилятора и температуру",
+      "heat_tick5.png"
+    ],
+    "reserve": [
+      "Резерв / ЦБ1, ЦБ3",
+      "2 л, ручная порция 2 л, вентилятор включён",
+      "2 л, расход 0, reserve, вентилятор включён",
+      "Пульт показывает отказ по резерву",
+      "reserve_tick1.png"
+    ],
+    "sensor": [
+      "Отказ влажности / ЦБ2, ЦБ3",
+      "9 л, T=29 °C, проба с такта −2",
+      "На тактах 1–2: 9 л; на 3: 7 л; климат работает",
+      "Нет свежих данных; после восстановления меняется остаток",
+      "sensor_tick1.png"
+    ],
+    "manual_stale": [
+      "Ручная старая проба / ЦБ2",
+      "8 л, пробе 3 такта",
+      "8 л, расход 0, stale",
+      "Разбор отказа по старой пробе",
+      "manual_stale_tick1.png"
+    ],
+    "repeat_sample": [
+      "Повторная проба / ЦБ1, ЦБ2",
+      "8 л; проба такта 1 сохранена на такте 2",
+      "После первой 6 л, после второй 6 л, sample_already_used",
+      "Разбор выдачи и отказа повторной пробы",
+      "repeat_sample_result.png"
+    ]
+  },
+  "route": {
+    "mode": "secure",
+    "operation": "diagnostic",
+    "session_id": "67a540932f9145f599f6ba7aa506f020",
+    "tick": 0,
+    "request_id": "4380ccdb41544f4490abc3d7392276a9",
+    "reason": "route_denied",
+    "route": {
+      "source": "ui",
+      "destination": "simulator",
+      "operation": "unknown_operation"
+    }
+  },
+  "cycle": {
+    "operation": "product_reply",
+    "session_id": "63e3486cc6d24307876f2302299df96f",
+    "request_id": "d91151fdeb6c45c09f97cac8ea883bba",
+    "tick": 1,
+    "command": "cycle_start",
+    "accepted": true,
+    "reason": null,
+    "passport": {
+      "session_id": "63e3486cc6d24307876f2302299df96f",
+      "cycle_id": "d91151fdeb6c45c09f97cac8ea883bba",
+      "finished_tick": 1,
+      "profile_name": "Вечерний уход",
+      "profile_snapshot": {
+        "name": "Вечерний уход",
+        "ordered_steps": [
+          "irrigation",
+          "climate"
+        ],
+        "capacity_l": 10,
+        "reserve_l": 1,
+        "dose_l": 2,
+        "dry_below_pct": 25,
+        "dose_gain_pp": 12,
+        "fan_on_c": 28,
+        "fan_off_c": 25,
+        "cooling_per_tick_c": 1,
+        "max_sample_age_ticks": 2
+      },
+      "steps": [
+        {
+          "step": "irrigation",
+          "step_index": 0,
+          "status": "confirmed",
+          "reason": null,
+          "action": {
+            "action": "water_dose",
+            "effect_id": 1,
+            "accepted": true,
+            "reason": null,
+            "before": {
+              "water_l": 5,
+              "soil_pct": 24,
+              "temp_c": 24,
+              "fan_on": false,
+              "pump_on": false,
+              "dose_count": 0
+            },
+            "after": {
+              "water_l": 3,
+              "soil_pct": 36,
+              "temp_c": 24,
+              "fan_on": false,
+              "pump_on": false,
+              "dose_count": 1
+            },
+            "actual_litres": 2
+          }
+        },
+        {
+          "step": "climate",
+          "step_index": 1,
+          "status": "skipped",
+          "reason": "fan_unchanged",
+          "action": null
+        }
+      ],
+      "consumed_l": 2,
+      "water_l": 3
+    },
+    "cycle_id": "d91151fdeb6c45c09f97cac8ea883bba",
+    "profile_name": "Вечерний уход",
+    "steps": [
+      {
+        "step": "irrigation",
+        "step_index": 0,
+        "status": "confirmed",
+        "reason": null,
+        "action": {
+          "action": "water_dose",
+          "effect_id": 1,
+          "accepted": true,
+          "reason": null,
+          "before": {
+            "water_l": 5,
+            "soil_pct": 24,
+            "temp_c": 24,
+            "fan_on": false,
+            "pump_on": false,
+            "dose_count": 0
+          },
+          "after": {
+            "water_l": 3,
+            "soil_pct": 36,
+            "temp_c": 24,
+            "fan_on": false,
+            "pump_on": false,
+            "dose_count": 1
+          },
+          "actual_litres": 2
+        }
+      },
+      {
+        "step": "climate",
+        "step_index": 1,
+        "status": "skipped",
+        "reason": "fan_unchanged",
+        "action": null
+      }
+    ],
+    "water_l": 3,
+    "consumed_l": 2
+  }
+}

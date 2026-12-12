@@ -1,0 +1,36 @@
+flowchart LR
+    UI[UI и камера]:::low
+    Profiles[ProfilesService<br/>ProfileBook и кэш ID]:::raise
+    Coordinator[CycleCoordinator<br/>pending и ответы]:::raise
+    Simulator[SecureSimulator<br/>World и пробы]:::raise
+    Planner[CarePlanner<br/>ожидаемые рекомендации]:::low
+    Water[WaterGuard<br/>свежесть и одноразовость]:::raise
+    Climate[ClimateControl<br/>температура и гистерезис]:::raise
+    Archive[VerifiedArchive<br/>паспорта]:::raise
+    Runner[ScenarioRunner<br/>условия и наблюдения]:::trusted
+    Monitor[Монитор безопасности<br/>39 точных разрешённых троек]:::monitor
+    UI -->|profile_*, cycle_start, irrigation_request, tank_refill| Profiles
+    Profiles -->|care_request| Coordinator
+    Profiles -->|product_reply| UI
+    Coordinator -->|care_begin, care_refill| Simulator
+    Simulator -->|care_result| Coordinator
+    Simulator -->|care_sample| Planner
+    Planner -->|water_check| Water
+    Water -->|water_checked| Planner
+    Planner -->|climate_check| Climate
+    Climate -->|climate_checked| Planner
+    Planner -->|care_plan| Simulator
+    Coordinator -->|archive_put| Archive
+    Archive -->|archive_stored| Coordinator
+    Coordinator -->|product_reply| UI
+    UI -->|archive_list, archive_delete| Archive
+    Archive -->|archive_reply| UI
+    UI -->|snapshot_request| Simulator
+    Simulator -->|action_observed, state_snapshot| UI
+    Runner <-->|world_load, world_step / world_done, факты| Simulator
+    UI <-->|команды сцен / status, trial_result| Runner
+    Monitor -.->|Каждая сплошная стрелка означает Event через монитор| Simulator
+    classDef low fill:#FBE2DC,stroke:#AA5D4D
+    classDef raise fill:#FFF0BA,stroke:#AC8B2D
+    classDef trusted fill:#DCEBD5,stroke:#66805A
+    classDef monitor fill:#DDE8F3,stroke:#50718D

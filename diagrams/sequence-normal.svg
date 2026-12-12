@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1200" viewBox="0 0 1900 1200">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker></defs>
+<rect width="1900" height="1200" fill="white"/>
+<polyline points="100,190 100,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="340,190 340,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="580,190 580,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="820,190 820,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="1060,190 1060,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="1300,190 1300,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="1540,190 1540,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="1780,190 1780,1100" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="100,245 340,245" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="340,302 580,302" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="580,359 820,359" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="820,416 1060,416" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1060,473 1300,473" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1060,530 1540,530" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1300,587 1060,587" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1540,644 1060,644" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1060,701 820,701" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="820,758 100,758" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="820,815 580,815" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="580,872 1780,872" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1780,929 580,929" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="580,986 100,986" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="15" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="31" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">UI</text>
+<rect x="255" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="271" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Профили</text>
+<rect x="495" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="511" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Координатор</text>
+<rect x="735" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="751" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Симулятор</text>
+<rect x="975" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="991" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">План</text>
+<rect x="1215" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="1231" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Полив</text>
+<rect x="1455" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="1471" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Климат</text>
+<rect x="1695" y="120" width="170" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="1711" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Архив</text>
+<rect x="112" y="219" width="224.625" height="22" fill="white"/>
+<text x="115" y="235" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">1. cycle_start: выбранное имя</text>
+<rect x="352" y="276" width="239.2421875" height="22" fill="white"/>
+<text x="355" y="292" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">2. care_request: копия профиля</text>
+<rect x="592" y="333" width="169.65625" height="22" fill="white"/>
+<text x="595" y="349" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">3. care_begin: cycle_id</text>
+<rect x="832" y="390" width="219.7890625" height="22" fill="white"/>
+<text x="835" y="406" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">4. care_sample: пробы и такт</text>
+<rect x="1072" y="447" width="113.609375" height="22" fill="white"/>
+<text x="1075" y="463" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">5. water_check</text>
+<rect x="1072" y="504" width="125.1640625" height="22" fill="white"/>
+<text x="1075" y="520" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">6. climate_check</text>
+<rect x="1072" y="561" width="266.234375" height="22" fill="white"/>
+<text x="1075" y="577" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">7. water_checked: пригодная проба</text>
+<rect x="1072" y="618" width="200.2890625" height="22" fill="white"/>
+<text x="1075" y="634" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">8. climate_checked: режим</text>
+<rect x="832" y="675" width="225.375" height="22" fill="white"/>
+<text x="835" y="691" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">9. care_plan: шаги по порядку</text>
+<rect x="112" y="732" width="440.7890625" height="22" fill="white"/>
+<text x="115" y="748" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">10. action_observed + state_snapshot: фактическая выдача</text>
+<rect x="592" y="789" width="289.2109375" height="22" fill="white"/>
+<text x="595" y="805" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">11. care_result: подтверждённые шаги</text>
+<rect x="592" y="846" width="244.265625" height="22" fill="white"/>
+<text x="595" y="862" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">12. archive_put: полный паспорт</text>
+<rect x="592" y="903" width="308.3359375" height="22" fill="white"/>
+<text x="595" y="919" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">13. archive_stored: запись подтверждена</text>
+<rect x="112" y="960" width="257.265625" height="22" fill="white"/>
+<text x="115" y="976" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">14. product_reply: успех и паспорт</text>
+<text x="44" y="44" font-family="Arial" font-size="34" font-weight="bold" fill="#243D38">Штатный цикл и паспорт</text>
+<text x="44" y="82" font-family="Arial" font-size="19" font-weight="normal" fill="#243D38">Логические адресаты. Каждый прикладной переход доставляет монитор безопасности.</text>
+<text x="44" y="1160" font-family="Arial" font-size="23" font-weight="bold" fill="#243D38">Изменение воды происходит до action_observed. Успех полного цикла сообщается после archive_stored.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker></defs>
+<rect width="1600" height="1030" fill="white"/>
+<polyline points="140,190 140,950" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="465,190 465,950" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="790,190 790,950" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="1115,190 1115,950" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="1440,190 1440,950" fill="none" stroke="#C8D2CD" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<polyline points="140,250 465,250" fill="none" stroke="#A94E3A" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="465,340 140,340" fill="none" stroke="#A94E3A" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="790,530 1115,530" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1115,615 1440,615" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1440,700 1115,700" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1115,785 790,785" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="790,870 140,870" fill="none" stroke="#2B6654" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="40" y="120" width="200" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="56" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">UI</text>
+<rect x="365" y="120" width="200" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="381" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Монитор</text>
+<rect x="690" y="120" width="200" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="706" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Симулятор</text>
+<rect x="1015" y="120" width="200" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="1031" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">План</text>
+<rect x="1340" y="120" width="200" height="70" rx="9" fill="#F1F4F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="1356" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Полив</text>
+<rect x="152" y="222" width="329.9609375" height="22" fill="white"/>
+<text x="155" y="238" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">1. ui → simulator: care_plan без полномочия</text>
+<rect x="152" y="312" width="303.4375" height="22" fill="white"/>
+<text x="155" y="328" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">2. diagnostic: route_denied, доставки нет</text>
+<rect x="802" y="502" width="323.265625" height="22" fill="white"/>
+<text x="805" y="518" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">3. care_sample: возраст влажности 3 такта</text>
+<rect x="1127" y="587" width="113.609375" height="22" fill="white"/>
+<text x="1130" y="603" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">4. water_check</text>
+<rect x="1127" y="672" width="231.4609375" height="22" fill="white"/>
+<text x="1130" y="688" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">5. water_checked: refusal=stale</text>
+<rect x="802" y="757" width="377.6171875" height="22" fill="white"/>
+<text x="805" y="773" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">6. care_plan: полив с отказом, климат независимо</text>
+<rect x="152" y="842" width="413.5546875" height="22" fill="white"/>
+<text x="155" y="858" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">7. actual_litres=0, бак неизменен, вентилятор работает</text>
+<text x="44" y="44" font-family="Arial" font-size="34" font-weight="bold" fill="#243D38">Негативные сценарии</text>
+<text x="44" y="82" font-family="Arial" font-size="19" font-weight="normal" fill="#243D38">Логические адресаты. Каждый прикладной переход доставляет монитор безопасности.</text>
+<text x="44" y="985" font-family="Arial" font-size="22" font-weight="bold" fill="#243D38">При sensor: бак 9 л сохраняется до свежей пробы. При manual_stale: остаётся 8 л.</text>
+</svg>

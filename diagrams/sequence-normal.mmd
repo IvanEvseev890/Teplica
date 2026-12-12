@@ -1,0 +1,32 @@
+sequenceDiagram
+    autonumber
+    participant UI
+    participant Profiles
+    participant Coordinator
+    participant Simulator
+    participant Planner
+    participant WaterGuard
+    participant Climate
+    participant Archive
+    Note over UI,Archive: Все переходы — Event через монитор, session_id/request_id/tick
+    UI->>Profiles: cycle_start(name)
+    Profiles->>Coordinator: care_request(profile snapshot)
+    Coordinator->>Simulator: care_begin(cycle_id)
+    Simulator->>Simulator: begin_step: время, физика, пробы
+    Simulator->>Planner: care_sample
+    par Независимые проверки
+        Planner->>WaterGuard: water_check
+        WaterGuard-->>Planner: water_checked
+    and Климат
+        Planner->>Climate: climate_check
+        Climate-->>Planner: climate_checked
+    end
+    Planner->>Simulator: care_plan
+    Simulator->>Simulator: safe_plan, World.finish_step, резерв
+    Simulator-->>UI: action_observed, state_snapshot
+    Simulator-->>Coordinator: care_result
+    Coordinator->>Coordinator: Полнота, порядок, подтверждения, расход
+    Coordinator->>Archive: archive_put(passport)
+    Archive->>Archive: Проверка и одна запись на цикл
+    Archive-->>Coordinator: archive_stored
+    Coordinator-->>UI: product_reply(passport)

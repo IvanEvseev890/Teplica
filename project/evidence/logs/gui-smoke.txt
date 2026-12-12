@@ -1,0 +1,2 @@
+[ИНФО][QUEUES] создан каталог очередей
+Pygame run_window event loop: exit=0; SDL dummy; closed by QUIT

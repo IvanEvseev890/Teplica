@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker></defs>
+<rect width="1600" height="920" fill="white"/>
+<polyline points="300,220 490,220" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="840,245 1090,245" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="665,355 665,600" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="1290,600 1290,355" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="1190,355 1190,410 165,410 165,310" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="240,310 240,520 550,520 550,600" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="40" y="160" width="260" height="150" rx="9" fill="#FBE2DC" stroke="#70877C" stroke-width="1.5"/>
+<text x="56" y="191" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">UI / Pygame</text>
+<text x="56" y="219" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Команды и отображение</text>
+<text x="56" y="243" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Состояние пульта</text>
+<rect x="490" y="160" width="350" height="195" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="506" y="191" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">StarterController</text>
+<text x="506" y="219" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Реестр профилей</text>
+<text x="506" y="243" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Климат и полив</text>
+<text x="506" y="267" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Ожидание и паспорт</text>
+<text x="506" y="291" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">ProfileBook, pending, replies</text>
+<rect x="1090" y="160" width="400" height="195" rx="9" fill="#DCEBD5" stroke="#70877C" stroke-width="1.5"/>
+<text x="1106" y="191" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Simulator + World</text>
+<text x="1106" y="219" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Физическое состояние</text>
+<text x="1106" y="243" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Пробы и last_dose_tick</text>
+<text x="1106" y="267" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Атомарная доза и резерв</text>
+<rect x="490" y="600" width="350" height="130" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="506" y="631" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">StarterArchive</text>
+<text x="506" y="659" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Словарь паспортов</text>
+<text x="506" y="683" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Без проверки содержимого</text>
+<rect x="1090" y="600" width="400" height="150" rx="9" fill="#DCEBD5" stroke="#70877C" stroke-width="1.5"/>
+<text x="1106" y="631" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">ScenarioRunner</text>
+<text x="1106" y="659" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Входы сценария</text>
+<text x="1106" y="683" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Наблюдения и вердикт</text>
+<rect x="40" y="600" width="350" height="150" rx="9" fill="#DDE8F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="56" y="631" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Монитор безопасности</text>
+<text x="56" y="659" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Доставка всех Event</text>
+<text x="56" y="683" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Разрешённые тройки</text>
+<text x="56" y="707" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Запрет по умолчанию</text>
+<rect x="307" y="119" width="154.5078125" height="22" fill="white"/>
+<text x="310" y="135" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">profile_* / cycle_start</text>
+<rect x="307" y="140" width="129.625" height="22" fill="white"/>
+<text x="310" y="156" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">irrigation_request</text>
+<rect x="307" y="161" width="102.9453125" height="22" fill="white"/>
+<text x="310" y="177" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">product_reply</text>
+<rect x="847" y="179" width="168.78125" height="22" fill="white"/>
+<text x="850" y="195" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">care_begin / care_plan</text>
+<rect x="847" y="200" width="190.0859375" height="22" fill="white"/>
+<text x="850" y="216" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">care_sample / care_result</text>
+<rect x="682" y="459" width="88.71875" height="22" fill="white"/>
+<text x="685" y="475" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">archive_put</text>
+<rect x="682" y="480" width="110.9453125" height="22" fill="white"/>
+<text x="685" y="496" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">archive_stored</text>
+<rect x="1307" y="459" width="174.09375" height="22" fill="white"/>
+<text x="1310" y="475" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">world_load / world_step</text>
+<rect x="1307" y="480" width="148.953125" height="22" fill="white"/>
+<text x="1310" y="496" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">Факты / world_done</text>
+<rect x="797" y="384" width="245.2734375" height="22" fill="white"/>
+<text x="800" y="400" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">state_snapshot / action_observed</text>
+<rect x="257" y="494" width="194.5234375" height="22" fill="white"/>
+<text x="260" y="510" font-family="Arial" font-size="16" font-weight="normal" fill="#243D38">archive_list / archive_reply</text>
+<text x="44" y="44" font-family="Arial" font-size="34" font-weight="bold" fill="#243D38">Исходная архитектура</text>
+<text x="44" y="82" font-family="Arial" font-size="19" font-weight="normal" fill="#243D38">Логические адресаты. Каждый прикладной переход доставляет монитор безопасности.</text>
+<text x="44" y="830" font-family="Arial" font-size="23" font-weight="bold" fill="#AA422D">Ошибки: возраст пробы игнорируется, ручной полив обходит проверку повторного использования.</text>
+<text x="44" y="870" font-family="Arial" font-size="20" font-weight="normal" fill="#243D38">5 дочерних процессов. World и ProfileBook — объекты внутри владельцев состояния.</text>
+</svg>

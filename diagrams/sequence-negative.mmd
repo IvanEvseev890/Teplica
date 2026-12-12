@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    participant UI
+    participant Monitor
+    participant Simulator
+    participant Planner
+    participant WaterGuard
+    participant Climate
+    UI->>Monitor: ui → simulator: care_plan
+    Monitor-->>UI: diagnostic: route_denied
+    Note over Monitor,Simulator: Событие не доставлено, физическое состояние неизменно
+    Note over UI,Climate: Далее — sensor, пробе влажности 3 такта, T=29 °C
+    Simulator->>Monitor: care_sample
+    Monitor->>Planner: care_sample
+    Planner->>WaterGuard: water_check (через Monitor)
+    WaterGuard-->>Planner: stale, расход 0 (через Monitor)
+    Planner->>Climate: climate_check (через Monitor)
+    Climate-->>Planner: fan_on=true (через Monitor)
+    Planner->>Simulator: care_plan (через Monitor)
+    Simulator->>Simulator: Повторная проверка собственного контекста
+    Simulator-->>UI: action_observed: actual_litres=0, stale (через Monitor)
+    Simulator-->>UI: state_snapshot: 9 л, вентилятор включён (через Monitor)

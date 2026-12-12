@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/></marker></defs>
+<rect width="1600" height="920" fill="white"/>
+<polyline points="205,280 205,330 805,330 805,385" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="595,280 595,330 805,330 805,385" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="985,280 985,330 805,330 805,385" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="1375,280 1375,330 805,330 805,385" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="205,670 205,590 805,590 805,530" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="595,670 595,590 805,590 805,530" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="985,670 985,590 805,590 805,530" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="1375,670 1375,590 805,590 805,530" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<polyline points="370,455 610,455" fill="none" stroke="#536963" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="610" y="385" width="390" height="145" rx="9" fill="#DDE8F3" stroke="#70877C" stroke-width="1.5"/>
+<text x="626" y="416" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">Монитор безопасности</text>
+<text x="626" y="444" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">41 разрешённых троек</text>
+<text x="626" y="468" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Остальные маршруты запрещены</text>
+<rect x="40" y="180" width="330" height="100" rx="9" fill="#FBE2DC" stroke="#70877C" stroke-width="1.5"/>
+<text x="56" y="211" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">UI / Pygame</text>
+<text x="56" y="239" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="430" y="180" width="330" height="100" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="446" y="211" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">ProfilesService</text>
+<text x="446" y="239" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="820" y="180" width="330" height="100" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="836" y="211" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">CycleCoordinator</text>
+<text x="836" y="239" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="1210" y="180" width="330" height="100" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="1226" y="211" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">VerifiedArchive</text>
+<text x="1226" y="239" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="40" y="670" width="330" height="100" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="56" y="701" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">WaterGuard</text>
+<text x="56" y="729" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="430" y="670" width="330" height="100" rx="9" fill="#FBE2DC" stroke="#70877C" stroke-width="1.5"/>
+<text x="446" y="701" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">CarePlanner</text>
+<text x="446" y="729" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="820" y="670" width="330" height="100" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="836" y="701" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">SecureSimulator</text>
+<text x="836" y="729" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="1210" y="670" width="330" height="100" rx="9" fill="#FFF0BA" stroke="#70877C" stroke-width="1.5"/>
+<text x="1226" y="701" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">ClimateControl</text>
+<text x="1226" y="729" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Собственная входная очередь</text>
+<rect x="40" y="400" width="330" height="110" rx="9" fill="#DCEBD5" stroke="#70877C" stroke-width="1.5"/>
+<text x="56" y="431" font-family="Arial" font-size="21" font-weight="bold" fill="#243D38">ScenarioRunner</text>
+<text x="56" y="459" font-family="Arial" font-size="17" font-weight="normal" fill="#243D38">Доверенный ведущий</text>
+<text x="44" y="44" font-family="Arial" font-size="34" font-weight="bold" fill="#243D38">Обмен через монитор</text>
+<text x="44" y="82" font-family="Arial" font-size="19" font-weight="normal" fill="#243D38">Стрелки показывают доставку: прикладные процессы не пересылают данные друг другу напрямую.</text>
+<text x="45" y="840" font-family="Arial" font-size="22" font-weight="bold" fill="#243D38">Команды, ответы, пробы, планы, факты, снимки и паспорта — Event через одну точку контроля.</text>
+<text x="45" y="880" font-family="Arial" font-size="20" font-weight="normal" fill="#243D38">Модель кооперативная: криптографического удостоверения source и защищённой ОС нет.</text>
+</svg>

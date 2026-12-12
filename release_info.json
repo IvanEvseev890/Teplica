@@ -1,0 +1,26 @@
+{
+  "application_version": "3.2",
+  "documentation_date": "2026-12-13",
+  "presentation_slides": 11,
+  "scenario_total": 6,
+  "scenario_secure_passed": 6,
+  "scenario_starter_passed": 3,
+  "test_total": 77,
+  "tests_by_file": {
+    "test_game.py": 17,
+    "test_manual.py": 12,
+    "test_mission.py": 15,
+    "test_practice.py": 10,
+    "test_security.py": 23
+  },
+  "policy_routes": 41,
+  "pygame_frames": 42,
+  "system_files_unchanged": 7,
+  "evidence": {
+    "tests": "project/evidence/logs/tests.txt.stderr.txt",
+    "scenarios": "project/evidence/logs/summary.json",
+    "routes": "diagrams/policy.csv",
+    "frames": "project/evidence/screenshots/frames.json"
+  },
+  "tests_log_sha256": "7d1f5663e8ba916d497e0ab1cb8dede009d11acc3dccb09d6cd00092fc22090e"
+}
